@@ -82,7 +82,8 @@ Follow these steps to run the project on your ESP32 board.
 Clone the repository using Git:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/5_led_pattern_gen_esp32.git
+git clone https://github.com/ahmedali6255/5_led_pattern_generator_esp32
+.git
 ```
 
 Alternatively:
