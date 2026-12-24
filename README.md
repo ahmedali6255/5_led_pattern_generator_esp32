@@ -45,7 +45,7 @@ The sketch uses `INPUT_PULLUP`, so an external pull-up resistor is not required.
 
 > **Note:** GPIO 15 is an ESP32 strapping pin. If the board has boot or upload problems, move the button signal wire to a suitable free GPIO (for example GPIO 25) and update `buttonPin` in the sketch to match.
 
-![Wiring close-up showing the ESP32, LEDs, resistors and jumper wires](circuit-wiring.jpg)
+![Wiring close-up showing the ESP32, LEDs, resistors and jumper wires](circuit-wiring-v2.jpg)
 
 ## LED Patterns
 
