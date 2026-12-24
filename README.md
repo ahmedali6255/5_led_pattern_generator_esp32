@@ -61,9 +61,7 @@ The pattern step delay is set to 200 milliseconds in the sketch.
 
 ## Demo
 
-<video src="demo.mp4" controls muted width="480"></video>
-
-If the video does not play in your browser, [watch the demo here](demo.mp4).
+https://github.com/user-attachments/assets/b8046514-9689-4a75-aa81-2fa85349a569
 
 ## Software Requirements
 
